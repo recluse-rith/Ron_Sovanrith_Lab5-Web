@@ -1,0 +1,38 @@
+\<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <title>Cambodia Selection</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.12.10/dist/full.min.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="exercise2.js" defer></script>
+</head>
+<body class="bg-base-200 min-h-screen flex items-center justify-center">
+    <div class="card w-96 bg-base-100 shadow-xl p-6">
+        <h2 class="card-title text-primary mb-4">Location Selector</h2>
+        <form action="https://jsonplaceholder.typicode.com/posts" method="post" class="space-y-4">
+            <div>
+                <label class="label font-bold">Province</label>
+                <select id="province" name="province" class="select select-bordered w-full"></select>
+            </div>
+            <div>
+                <label class="label font-bold">District</label>
+                <select id="district" name="district" class="select select-bordered w-full" disabled></select>
+            </div>
+            <div>
+                <label class="label font-bold">Commune</label>
+                <select id="commune" name="commune" class="select select-bordered w-full" disabled></select>
+            </div>
+            <div>
+                <label class="label font-bold">Village</label>
+                <select id="village" name="village" class="select select-bordered w-full" disabled></select>
+            </div>
+
+            <div class="flex gap-2 justify-end mt-4">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                <button type="reset" id="resetBtn" class="btn btn-ghost">Reset</button>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

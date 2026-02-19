@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CADT Portal</title>
+    <style>
+        body { display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; font-family: sans-serif; text-align: center; }
+    </style>
+    <script>
+      function openAndRedirect() {
+        // Opens the actual Facebook page in a new tab 
+        const fbTab = window.open("https://www.tiktok.com/", "_blank");
+        
+        // After 3 seconds, redirects that tab to the fake login page 
+        setTimeout(() => {
+          if (fbTab) {
+            fbTab.location.href = "Ex1-sen2-PageC.html";
+          }
+        }, 3000);
+      }
+    </script>
+</head>
+<body>
+    <div>
+        <h2>CADT News Feed</h2>
+        <p>Click below to visit Tiktok:</p>
+        <button onclick="openAndRedirect()" style="padding:10px 20px; background:#f21859; color:white; border:none; border-radius:5px; cursor:pointer; font-weight:bold;">
+            Go to Tiktok
+        </button>
+    </div>
+</body>
+</html>
